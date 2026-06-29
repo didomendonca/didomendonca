@@ -1,0 +1,6 @@
+{
+  "name": "Mushoku Tensei Magic Game",
+  "description": "A magical RPG action-adventure game themed around Mushoku Tensei, featuring spell casting, control configuration, and retro style arena combat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
